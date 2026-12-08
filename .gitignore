@@ -1,0 +1,12 @@
+# Build output. The exe is published as a GitHub Release asset, not committed.
+/build/
+/dist/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Files copied off a real agent must never be committed.
+scsm.log
+scsm.ini
